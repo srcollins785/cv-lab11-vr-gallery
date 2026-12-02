@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><title>Lab 11 Virtual Gallery</title>
+<style>
+html,body{margin:0;background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;overflow:hidden}
+#stage{position:relative;width:1280px;height:720px}
+canvas{display:block}
+#hud{position:absolute;left:8px;top:8px;background:#000a;padding:6px 10px;border-radius:6px;white-space:pre;font-family:ui-monospace,monospace}
+#help{position:absolute;left:8px;bottom:8px;background:#000a;padding:6px 10px;border-radius:6px}
+#label{position:absolute;right:12px;top:12px;width:260px;background:#fffffff0;color:#111;padding:10px 12px;border-radius:8px;display:none}
+#ann{position:absolute;inset:0;pointer-events:none}
+</style></head><body>
+<div id="stage"><div id="hud"></div><div id="label"></div><div id="ann"></div>
+<div id="help">Drag = turn head (simulated) · A/D = lateral ±1 m · ←/→/↑/↓ = turn · click exhibit = select · Esc = deselect · R = reset · O = ortho toggle · H = hide annotations</div></div>
+<script type="module" src="src/main.js"></script>
+</body></html>

@@ -1,0 +1,77 @@
+{
+ "budget_90hz_ms": 11.11111111111111,
+ "rows": [
+  {
+   "config": "baseline_scale3",
+   "run": 1,
+   "n_frames": 31283,
+   "elapsed_s": 30.9996,
+   "fps": 1009.1420534458509,
+   "median_ms": 0.9,
+   "p95_ms": 1.2,
+   "max_ms": 7.1,
+   "cpu_median_ms": 0.7,
+   "cpu_p95_ms": 1.0
+  },
+  {
+   "config": "baseline_scale3",
+   "run": 2,
+   "n_frames": 32675,
+   "elapsed_s": 31.0982,
+   "fps": 1050.7038992610505,
+   "median_ms": 0.9,
+   "p95_ms": 1.1,
+   "max_ms": 6.7,
+   "cpu_median_ms": 0.7,
+   "cpu_p95_ms": 0.9
+  },
+  {
+   "config": "baseline_scale3",
+   "run": 3,
+   "n_frames": 32109,
+   "elapsed_s": 30.7985,
+   "fps": 1042.5507735766353,
+   "median_ms": 0.9,
+   "p95_ms": 1.1,
+   "max_ms": 6.8,
+   "cpu_median_ms": 0.8,
+   "cpu_p95_ms": 0.9
+  },
+  {
+   "config": "optimized_scale1",
+   "run": 1,
+   "n_frames": 43117,
+   "elapsed_s": 30.7991,
+   "fps": 1399.943504842674,
+   "median_ms": 0.6,
+   "p95_ms": 1.0,
+   "max_ms": 6.7,
+   "cpu_median_ms": 0.5,
+   "cpu_p95_ms": 0.8
+  },
+  {
+   "config": "optimized_scale1",
+   "run": 2,
+   "n_frames": 46625,
+   "elapsed_s": 30.7955,
+   "fps": 1514.0199055056746,
+   "median_ms": 0.6,
+   "p95_ms": 0.9,
+   "max_ms": 6.1,
+   "cpu_median_ms": 0.5,
+   "cpu_p95_ms": 0.7
+  },
+  {
+   "config": "optimized_scale1",
+   "run": 3,
+   "n_frames": 46940,
+   "elapsed_s": 30.7996,
+   "fps": 1524.0457668281406,
+   "median_ms": 0.6,
+   "p95_ms": 0.9,
+   "max_ms": 9.1,
+   "cpu_median_ms": 0.4,
+   "cpu_p95_ms": 0.7
+  }
+ ]
+}
