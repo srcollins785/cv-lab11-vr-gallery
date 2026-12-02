@@ -29,7 +29,7 @@ Units meters; +X right, +Y up, camera looks along −Z. Start pose (0, 1.6, 0), 
 Frame-time CSVs: `results/frames_<config>_run<N>.csv` with columns `t_s, interval_ms, cpu_render_ms`. `interval_ms` is the rAF-to-rAF interval of the application, with a 1-pixel `readPixels` per frame that forces the GPU to finish (so it includes GPU work). It is not display scan-out time and not motion-to-photons latency. Timer resolution ≈ 0.05-0.1 ms. Numbers depend on the machine (here: Apple M4 Max, Chrome ANGLE/Metal); rerunning gives different absolute values.
 
 ## Demo video
-`demo/Lab11_Demo.mp4` (recorded at 1280x808 and cropped to the 1280x720 canvas), real mouse/keyboard input recorded from the app, captions only (no voice-over). Rebuild: `.venv/bin/python demo/record_demo.py`.
+`demo/Lab11_Demo.mp4` (recorded at 1280x808 and cropped to the 1280x720 canvas), real mouse/keyboard input recorded from the app, with captions and a **synthetic** narration (macOS `say`, voice "Samantha"; not a human recording). Rebuild: `.venv/bin/python demo/record_demo.py`.
 
 ## Layout
 `app/` (index.html, `src/main.js`, `src/pose.js` shared math, `vendor/`) · `scripts/` · `tests/` · `results/` · `plots/` · `report/` · `demo/` · `PLAN.md`.
